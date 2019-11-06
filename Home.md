@@ -9,7 +9,7 @@ L'objectif de ce projet est de continuer l'implémentation d'un interpréteur - 
 * Ajout de la boucle for avec indice
 * Ajout des conditions (if, else, else if)
 * Revoir la manière d'indenter le code des fichiers source (comme en Python ; deux-points (:), tabulations, pas de point-virgules (;))
-* Ajout des types de variables (nombre, string, boolean)
+* Ajout de types de variables (nombre, string, boolean)
 * Contrôle des opérations sur les variables en fonction de leur type
 * Ajout des fonctions
 
