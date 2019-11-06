@@ -10,7 +10,7 @@
 * Faire des contrôles de types
 
 ### Objectifs secondaires
-* Ajouter des raccourcis via des emojis, par exemple, {:),10,1} = for(i = 0; i<10; i += 1)
+* Ajouter des raccourcis via des emojis, par exemple : {🙂, 10} = for (i = 0; i < 10; i++)
 * Ajouter foreach
 * Ajouter switch
 * Ajouter des types plus précis
