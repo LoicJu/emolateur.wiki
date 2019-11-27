@@ -1,5 +1,7 @@
 # Emolateur
 
+Quentin Vallat, Loïc Jurasz, Colin Friche
+
 ## Cahier des charges
 
 L'objectif de ce projet est de continuer l'implémentation d'un interpréteur - développé dans le cadre du cours Compilateurs - en lui ajoutant davantage de fonctionnalités.
