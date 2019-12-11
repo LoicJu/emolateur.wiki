@@ -1,5 +1,5 @@
 ## 04.12.19
-* Changé de méthode dans le lex. 
+* Changé de méthode dans le parser. 
   * Avant : declaration : TYPE assignation
   * Après : declaration : NUM assignation / declaration : STR assignation / declaration : BOOL assignation
 
